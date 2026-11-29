@@ -19547,5 +19547,47 @@
       }
     ],
     "attachments": []
+  },
+  {
+    "id": "laas-essilorluxottica-internship-wearable-eye-tracking-2027",
+    "title": "Stage — Prototype de suivi oculaire intégré à une monture de lunettes",
+    "jobType": "Internship",
+    "organization": "EssilorLuxottica / LAAS-CNRS",
+    "laboratory": "Laboratoire commun EssilorLuxottica–LAAS-CNRS",
+    "country": "France",
+    "city": "Labège",
+    "topics": [
+      "Perception & Cognitive Science",
+      "Human–Computer Interaction",
+      "Human Factors"
+    ],
+    "duration": "4 à 6 mois",
+    "compensation": null,
+    "startDate": "2027-03-01",
+    "applicationDeadline": null,
+    "contact": null,
+    "applicationUrl": "https://www.laas.fr/fr/offres/stage-d%C3%A9veloppement-dun-prototype-deye-tracking-int%C3%A9gr%C3%A9-dans-une-monture-de-lunettes-hf/",
+    "description": "Développer un prototype de suivi du regard intégré à une monture de lunettes. Le stage porte sur l’électronique embarquée, l’analyse en temps réel des signaux et l’évaluation de la précision et de l’ergonomie en conditions réelles.",
+    "publishedAt": "2026-10-21T00:00:00.000Z",
+    "updatedAt": "2026-11-29T00:07:00.000Z",
+    "sources": [
+      {
+        "label": "LAAS-CNRS · annonce du laboratoire",
+        "url": "https://www.laas.fr/fr/offres/stage-d%C3%A9veloppement-dun-prototype-deye-tracking-int%C3%A9gr%C3%A9-dans-une-monture-de-lunettes-hf/",
+        "receivedAt": "2026-11-29T00:07:00.000Z"
+      },
+      {
+        "label": "EssilorLuxottica · annonce employeur 1446393133",
+        "url": "https://careers.essilorluxottica.com/job/Labege-STAGE-D%C3%A9veloppement-d%26apos%3Bun-prototype-d%26apos%3Beye-tracking-int%C3%A9gr%C3%A9-dans-une-monture-de-lunettes-HF/1446393133/",
+        "receivedAt": "2026-11-29T00:07:00.000Z"
+      }
+    ],
+    "announcements": [
+      {
+        "id": "announcement-3dc94eecd6907026fe9a6998",
+        "announcedAt": "2026-10-21T00:00:00.000Z"
+      }
+    ],
+    "attachments": []
   }
 ]
