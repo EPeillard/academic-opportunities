@@ -9122,9 +9122,9 @@
     "applicationDeadline": "2027-01-04",
     "contact": "ilyena.hirskyj-douglas@glasgow.ac.uk",
     "applicationUrl": "https://www.findaphd.com/phds/project/phd-in-computing-science-futurefauna-reshaping-the-future-of-animal-computer-interaction-through-a-framework-for-animal-user-needs-and-agency/?p200087=",
-    "description": "Design and build interfaces centered on animals' needs, particularly in zoos, within the FUTUREFAUNA project. Funding is open to UK/EU citizens.",
+    "description": "Design and build interfaces centered on animals' needs and agency, particularly in zoos, within the FUTUREFAUNA project. Funding covers fees and a UKRI-rate stipend for eligible UK and EU applicants.",
     "publishedAt": "2026-10-19T10:44:43.000Z",
-    "updatedAt": "2026-10-27T00:00:00.000Z",
+    "updatedAt": "2026-11-29T07:40:35.558Z",
     "sources": [
       {
         "label": "Research vacancy announcement",
@@ -19586,6 +19586,160 @@
       {
         "id": "announcement-3dc94eecd6907026fe9a6998",
         "announcedAt": "2026-10-21T00:00:00.000Z"
+      }
+    ],
+    "attachments": []
+  },
+  {
+    "id": "ucph-postdoc-traction-hci-theory-2027",
+    "title": "Postdoc in Theory in Human–Computer Interaction",
+    "jobType": "Postdoc",
+    "organization": "University of Copenhagen",
+    "laboratory": "Section on Human-Centred Computing",
+    "country": "Denmark",
+    "city": "Copenhagen",
+    "topics": ["Human–Computer Interaction"],
+    "duration": "2 years",
+    "compensation": null,
+    "startDate": "2027-04-01",
+    "applicationDeadline": "2026-12-01",
+    "contact": null,
+    "applicationUrl": "https://employment.ku.dk/all-vacancies/?show=171279",
+    "description": "Full-time postdoctoral position in the TRACTION project on developing and applying theory to understand, evaluate and design interactive systems. Duties include research and some teaching.",
+    "publishedAt": "2026-11-18T00:00:00.000Z",
+    "updatedAt": "2026-11-29T07:40:35.558Z",
+    "sources": [
+      {
+        "label": "University of Copenhagen · employment portal",
+        "url": "https://employment.ku.dk/all-vacancies/?show=171279",
+        "receivedAt": "2026-11-18T00:00:00.000Z"
+      }
+    ],
+    "announcements": [],
+    "attachments": []
+  },
+  {
+    "id": "utrecht-assistant-professor-interaction-technology-2027",
+    "title": "Assistant Professor in Interaction Technology",
+    "jobType": "Faculty",
+    "organization": "Utrecht University",
+    "laboratory": "Department of Information and Computing Sciences",
+    "country": "Netherlands",
+    "city": "Utrecht",
+    "topics": ["Human–Computer Interaction"],
+    "duration": null,
+    "compensation": null,
+    "startDate": null,
+    "applicationDeadline": "2027-01-03",
+    "contact": null,
+    "applicationUrl": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/assistant-professor-in-interaction-technology",
+    "description": "Join the Interaction division and contribute to teaching in Information Science, Human–Computer Interaction, and Game and Media Technology.",
+    "publishedAt": "2026-11-24T08:58:46.000Z",
+    "updatedAt": "2026-11-29T07:40:35.558Z",
+    "sources": [
+      {
+        "label": "Utrecht University · vacancy",
+        "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/assistant-professor-in-interaction-technology",
+        "receivedAt": "2026-11-24T08:58:46.000Z"
+      }
+    ],
+    "announcements": [],
+    "attachments": []
+  },
+  {
+    "id": "imperial-design-engineering-phd-scholarships-2027",
+    "title": "Three PhD scholarships in Design Engineering",
+    "jobType": "PhD",
+    "organization": "Imperial College London",
+    "laboratory": "Dyson School of Design Engineering",
+    "country": "United Kingdom",
+    "city": "London",
+    "topics": ["Interdisciplinary", "AI & Machine Learning"],
+    "duration": null,
+    "compensation": null,
+    "startDate": null,
+    "applicationDeadline": "2027-01-11",
+    "contact": null,
+    "applicationUrl": "https://www.imperial.ac.uk/design-engineering/study/phd/funding-opportunities/design-engineering-scholarships/design-engineering-phd-scholarships-deps/",
+    "description": "Three funded PhD scholarships for 2027/28, two for overseas students and one for a home student. The projects cover materials as a service, evaluation of conversational AI, and strategic engineering for in-orbit servicing. Apply with the project name. Successful applicants must start between August 2027 and July 2028.",
+    "publishedAt": "2026-11-24T09:54:42.000Z",
+    "updatedAt": "2026-11-29T07:40:35.558Z",
+    "sources": [
+      {
+        "label": "Imperial College London · Design Engineering PhD Scholarships",
+        "url": "https://www.imperial.ac.uk/design-engineering/study/phd/funding-opportunities/design-engineering-scholarships/design-engineering-phd-scholarships-deps/",
+        "receivedAt": "2026-11-24T09:54:42.000Z"
+      }
+    ],
+    "announcements": [],
+    "attachments": []
+  },
+  {
+    "id": "mbzuai-postdoc-hci-neurodiversity-2026",
+    "title": "Postdoctoral Researcher in Human–Computer Interaction for Neurodiversity",
+    "jobType": "Postdoc",
+    "organization": "Mohamed bin Zayed University of Artificial Intelligence",
+    "laboratory": null,
+    "country": "United Arab Emirates",
+    "city": "Abu Dhabi",
+    "topics": ["Human–Computer Interaction", "AI & Machine Learning"],
+    "duration": null,
+    "compensation": null,
+    "startDate": null,
+    "applicationDeadline": null,
+    "contact": null,
+    "applicationUrl": "https://forms.gle/PGeFjBabxiHuqdcLA",
+    "description": "Full-time postdoc studying the needs of neurodivergent people, caregivers, clinicians and local stakeholders, and evaluating AI-supported tools in clinical and everyday settings. Applications are reviewed on a rolling basis, according to the recruitment announcement.",
+    "publishedAt": "2026-11-20T00:46:05.000Z",
+    "updatedAt": "2026-11-29T07:40:35.558Z",
+    "sources": [
+      {
+        "label": "MBZUAI recruitment announcement · CHI-JOBS",
+        "url": "https://forms.gle/PGeFjBabxiHuqdcLA",
+        "receivedAt": "2026-11-20T00:46:05.000Z"
+      }
+    ],
+    "announcements": [
+      {
+        "id": "announcement-b70af656c403bb5940ddc306",
+        "announcedAt": "2026-11-20T00:46:05.000Z"
+      }
+    ],
+    "attachments": []
+  },
+  {
+    "id": "mbzuai-postdoc-hci-synthetic-nlp-data-2026",
+    "title": "Postdoc in HCI and Responsible AI for Synthetic NLP Data",
+    "jobType": "Postdoc",
+    "organization": "Mohamed bin Zayed University of Artificial Intelligence",
+    "laboratory": "Computing and Mathematical Sciences Division",
+    "country": "United Arab Emirates",
+    "city": "Abu Dhabi",
+    "topics": [
+      "Human–Computer Interaction",
+      "AI & Machine Learning",
+      "Data Science"
+    ],
+    "duration": "2 years",
+    "compensation": null,
+    "startDate": "2027-01-18",
+    "applicationDeadline": null,
+    "contact": null,
+    "applicationUrl": "https://apply.interfolio.com/196757",
+    "description": "Develop human-centred approaches to synthetic data for natural language processing with Divya Ramesh and Thamar Solorio. Research covers responsible AI frameworks, low-resource and high-risk applications, and data quality. The recruitment mail states that applications are reviewed until the position is filled. Check Interfolio for the current application schedule.",
+    "publishedAt": "2026-11-21T10:50:59.000Z",
+    "updatedAt": "2026-11-29T07:40:35.558Z",
+    "sources": [
+      {
+        "label": "MBZUAI recruitment announcement",
+        "url": "https://apply.interfolio.com/196757",
+        "receivedAt": "2026-11-21T10:50:59.000Z"
+      }
+    ],
+    "announcements": [
+      {
+        "id": "announcement-760461c92350e2093726aa8c",
+        "announcedAt": "2026-11-21T10:50:59.000Z"
       }
     ],
     "attachments": []
