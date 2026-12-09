@@ -19743,5 +19743,89 @@
       }
     ],
     "attachments": []
+  },
+  {
+    "id": "utah-faculty-games-human-values",
+    "title": "Assistant Professor in Games and Human Values",
+    "jobType": "Faculty",
+    "organization": "University of Utah",
+    "laboratory": "Division of Games",
+    "country": "United States",
+    "city": "Salt Lake City",
+    "topics": ["Interdisciplinary"],
+    "duration": null,
+    "compensation": null,
+    "startDate": "2027-07-01",
+    "applicationDeadline": null,
+    "contact": null,
+    "applicationUrl": "https://utah.peopleadmin.com/postings/211535",
+    "description": "Poste tenure-track portant sur la philosophie et l’esthétique du jeu, la valeur du jeu dans les contextes individuels et sociaux et les liens entre jeux et arts interactifs. Examen des candidatures jusqu’à ce que le poste soit pourvu.",
+    "publishedAt": "2026-10-09T00:00:00.000Z",
+    "updatedAt": "2026-12-09T00:00:00.000Z",
+    "sources": [
+      {
+        "label": "University of Utah Employment Site",
+        "url": "https://utah.peopleadmin.com/postings/211535",
+        "receivedAt": "2026-10-09T00:00:00.000Z"
+      }
+    ],
+    "announcements": [],
+    "attachments": []
+  },
+  {
+    "id": "utah-faculty-perception-cognition-games",
+    "title": "Associate / Full Professor in Perception and Cognition in Games",
+    "jobType": "Faculty",
+    "organization": "University of Utah",
+    "laboratory": "Division of Games",
+    "country": "United States",
+    "city": "Salt Lake City",
+    "topics": ["Human–Computer Interaction", "Interdisciplinary"],
+    "duration": null,
+    "compensation": null,
+    "startDate": "2027-07-01",
+    "applicationDeadline": null,
+    "contact": null,
+    "applicationUrl": "https://utah.peopleadmin.com/postings/211832",
+    "description": "Poste tenure-track sur les processus perceptifs et cognitifs dans les jeux et mondes virtuels, notamment la perception multisensorielle, la présence, l’incarnation et la cognition spatiale. Examen des candidatures jusqu’à ce que le poste soit pourvu.",
+    "publishedAt": "2026-10-27T00:00:00.000Z",
+    "updatedAt": "2026-12-09T00:00:00.000Z",
+    "sources": [
+      {
+        "label": "University of Utah Employment Site",
+        "url": "https://utah.peopleadmin.com/postings/211832",
+        "receivedAt": "2026-10-27T00:00:00.000Z"
+      }
+    ],
+    "announcements": [],
+    "attachments": []
+  },
+  {
+    "id": "utah-faculty-game-design",
+    "title": "Associate Professor in Game Design",
+    "jobType": "Faculty",
+    "organization": "University of Utah",
+    "laboratory": "Division of Games",
+    "country": "United States",
+    "city": "Salt Lake City",
+    "topics": ["Human–Computer Interaction", "Interdisciplinary"],
+    "duration": null,
+    "compensation": null,
+    "startDate": "2027-07-01",
+    "applicationDeadline": null,
+    "contact": null,
+    "applicationUrl": "https://utah.peopleadmin.com/postings/211857",
+    "description": "Poste tenure-track destiné à une personne dont les travaux de conception et de recherche contribuent aux principes, méthodes et outils de création de jeux. Examen des candidatures jusqu’à ce que le poste soit pourvu.",
+    "publishedAt": "2026-11-03T00:00:00.000Z",
+    "updatedAt": "2026-12-09T00:00:00.000Z",
+    "sources": [
+      {
+        "label": "University of Utah Employment Site",
+        "url": "https://utah.peopleadmin.com/postings/211857",
+        "receivedAt": "2026-11-03T00:00:00.000Z"
+      }
+    ],
+    "announcements": [],
+    "attachments": []
   }
 ]
