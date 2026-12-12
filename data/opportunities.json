@@ -19827,5 +19827,42 @@
     ],
     "announcements": [],
     "attachments": []
+  },
+  {
+    "id": "cnrs-femto-st-postdoc-smile-jeaauc-013",
+    "title": "Postdoctorat — Identification de systèmes pour les conversations en visioconférence",
+    "jobType": "Postdoc",
+    "organization": "CNRS",
+    "laboratory": "FEMTO-ST",
+    "country": "France",
+    "city": "Besançon",
+    "topics": [
+      "Human–Computer Interaction",
+      "Extended Reality",
+      "Perception & Cognitive Science"
+    ],
+    "duration": "18 mois",
+    "compensation": "3 000 à 4 500 € bruts par mois selon expérience",
+    "startDate": "2027-03-01",
+    "applicationDeadline": "2026-12-16",
+    "contact": null,
+    "applicationUrl": "https://emploi.cnrs.fr/Offres/CDD/UMR6174-JEAAUC-013/Default.aspx?lang=FR",
+    "description": "Postdoctorat au sein du groupe Femto Neuro, département AS2M de FEMTO-ST. Le projet COFFEE étudie les interactions faciales en visioconférence avec des filtres de réalité augmentée. La personne recrutée constituera le jeu de données SMILE à partir d’expériences menées sur la plateforme Ducksoup, modélisera le couplage des sourires et évaluera des stratégies de commande en temps réel.",
+    "publishedAt": "2026-11-26T00:00:00.000Z",
+    "updatedAt": "2026-12-12T00:00:00.000Z",
+    "sources": [
+      {
+        "label": "Portail Emploi CNRS",
+        "url": "https://emploi.cnrs.fr/Offres/CDD/UMR6174-JEAAUC-013/Default.aspx?lang=FR",
+        "receivedAt": "2026-12-12T00:00:00.000Z"
+      }
+    ],
+    "announcements": [
+      {
+        "id": "announcement-502f30b646636b33d9389afa",
+        "announcedAt": "2026-11-26T00:00:00.000Z"
+      }
+    ],
+    "attachments": []
   }
 ]
