@@ -19864,5 +19864,38 @@
       }
     ],
     "attachments": []
+  },
+  {
+    "id": "cnrs-bmbi-postdoc-predit4face-alegar-003",
+    "title": "Postdoctorat — Modélisation biomécanique des muscles du visage",
+    "jobType": "Postdoc",
+    "organization": "CNRS",
+    "laboratory": "Biomécanique et Bioingénierie",
+    "country": "France",
+    "city": "Compiègne",
+    "topics": ["AI & Machine Learning", "Graphics & Visualization"],
+    "duration": "18 mois",
+    "compensation": "3 041,58 € bruts",
+    "startDate": "2027-02-01",
+    "applicationDeadline": "2027-01-06",
+    "contact": null,
+    "applicationUrl": "https://emploi.cnrs.fr/Offres/CDD/UMR7338-ALEGAR-003/Default.aspx",
+    "description": "Le projet PREDIT4FACE vise à développer un jumeau numérique du visage pour étudier et réhabiliter la mimique faciale. Le postdoctorat porte sur la simulation en temps réel des tissus mous du visage, en combinant mécanique des milieux continus et apprentissage profond.",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "updatedAt": "2026-12-16T23:57:39.000Z",
+    "sources": [
+      {
+        "label": "Portail Emploi CNRS",
+        "url": "https://emploi.cnrs.fr/Offres/CDD/UMR7338-ALEGAR-003/Default.aspx",
+        "receivedAt": "2026-12-16T23:57:39.000Z"
+      }
+    ],
+    "announcements": [
+      {
+        "id": "announcement-5e13a8559cd2155f0574db80",
+        "announcedAt": "2026-12-16T00:00:00.000Z"
+      }
+    ],
+    "attachments": []
   }
 ]
