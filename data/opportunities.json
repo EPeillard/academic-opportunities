@@ -19897,5 +19897,75 @@
       }
     ],
     "attachments": []
+  },
+  {
+    "id": "cnrs-femto-st-postdoc-tactile-perception-jeaauc-015",
+    "title": "Postdoctorat — Tribologie et psychophysique de la perception tactile",
+    "jobType": "Postdoc",
+    "organization": "CNRS",
+    "laboratory": "FEMTO-ST",
+    "country": "France",
+    "city": "Besançon",
+    "topics": ["Perception & Cognitive Science"],
+    "duration": "18 mois",
+    "compensation": "3 000 à 4 500 € bruts par mois selon expérience",
+    "startDate": "2027-02-01",
+    "applicationDeadline": "2027-01-04",
+    "contact": null,
+    "applicationUrl": "https://emploi.cnrs.fr/Offres/CDD/UMR6174-JEAAUC-015/Default.aspx",
+    "description": "Le groupe Femto Neuro et l’équipe ECTO étudient la perception tactile lors de contacts à plusieurs doigts avec des matériaux souples. Le poste comprend la validation d’un tribomètre de pincement, des mesures de forces et de vibrations sur des mèches de cheveux et une contribution à l’étude des liens entre ces signaux et les sensations tactiles.",
+    "publishedAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-21T00:04:55.000Z",
+    "sources": [
+      {
+        "label": "Portail Emploi CNRS",
+        "url": "https://emploi.cnrs.fr/Offres/CDD/UMR6174-JEAAUC-015/Default.aspx",
+        "receivedAt": "2026-12-21T00:04:55.000Z"
+      }
+    ],
+    "announcements": [
+      {
+        "id": "announcement-c97ad00e66a25bbd2029dd11",
+        "announcedAt": "2026-12-15T00:00:00.000Z"
+      }
+    ],
+    "attachments": []
+  },
+  {
+    "id": "cnrs-lapsco-postdoc-human-ai-industry-clebel-004",
+    "title": "Postdoctorat en psychologie — Interaction humain-IA dans l’industrie",
+    "jobType": "Postdoc",
+    "organization": "CNRS",
+    "laboratory": "Laboratoire de psychologie sociale et cognitive",
+    "country": "France",
+    "city": "Clermont-Ferrand",
+    "topics": [
+      "Human–Computer Interaction",
+      "Human Factors",
+      "Perception & Cognitive Science"
+    ],
+    "duration": "18 mois",
+    "compensation": "3 041,58 à 4 216,70 € bruts par mois selon expérience",
+    "startDate": "2027-03-01",
+    "applicationDeadline": "2027-01-08",
+    "contact": null,
+    "applicationUrl": "https://emploi.cnrs.fr/Offres/CDD/UMR6024-CLEBEL-004/Default.aspx",
+    "description": "Le poste étudie l’adoption des assistants IA dans les ateliers industriels, notamment la confiance dans les recommandations et l’autonomie des opérateurs. La personne recrutée mènera une revue de littérature, concevra des questionnaires et des grilles d’entretien, puis les mettra à l’épreuve en usine avec un ingénieur en ergonomie.",
+    "publishedAt": "2026-12-19T00:00:00.000Z",
+    "updatedAt": "2026-12-21T00:04:55.000Z",
+    "sources": [
+      {
+        "label": "Portail Emploi CNRS",
+        "url": "https://emploi.cnrs.fr/Offres/CDD/UMR6024-CLEBEL-004/Default.aspx",
+        "receivedAt": "2026-12-21T00:04:55.000Z"
+      }
+    ],
+    "announcements": [
+      {
+        "id": "announcement-0aa2c5d0e06271af6aeaf54c",
+        "announcedAt": "2026-12-19T00:00:00.000Z"
+      }
+    ],
+    "attachments": []
   }
 ]

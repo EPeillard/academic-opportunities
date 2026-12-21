@@ -72,13 +72,13 @@ describe("original announcement details", () => {
   it("covers every available body and keeps shared documents consistent", () => {
     expect(
       opportunities.filter((offer) => offer.announcements.length).length,
-    ).toBe(512);
+    ).toBe(514);
     const ids = new Set(
       opportunities.flatMap((offer) =>
         offer.announcements.map((ref) => ref.id),
       ),
     );
-    expect(ids.size).toBe(485);
+    expect(ids.size).toBe(487);
     for (const id of ids) {
       const source = JSON.parse(
         readFileSync(`data/announcements/${id}.json`, "utf8"),
