@@ -20535,5 +20535,573 @@
         "receivedAt": "2026-12-27T08:59:00.000Z"
       }
     ]
+  },
+  {
+    "id": "lyon2-eric-full-professor-machine-learning-2027",
+    "title": "Full Professor in Machine Learning",
+    "jobType": "Faculty",
+    "organization": "Université Lumière Lyon 2",
+    "laboratory": "ERIC · Data Mining & Decision",
+    "country": "France",
+    "city": "Bron",
+    "topics": ["AI & Machine Learning", "Data Science"],
+    "duration": null,
+    "compensation": null,
+    "startDate": "2027-09-01",
+    "applicationDeadline": null,
+    "contact": "julien.jacques@univ-lyon2.fr; mihaela.scuturici@univ-lyon2.fr",
+    "applicationUrl": "https://www.galaxie.enseignementsup-recherche.gouv.fr/ensup/cand_recrutement.htm",
+    "description": "Professorship in CNU sections 27 and 26, with research in machine and statistical learning in the DMD team. Research areas include learning theory, reinforcement learning, frugal learning, privacy, XAI, NLP and complex data. Applications are through GALAXIE.",
+    "publishedAt": "2026-12-11T08:17:35.000Z",
+    "updatedAt": "2026-12-27T09:18:00.000Z",
+    "sources": [
+      {
+        "label": "Research vacancy announcement · bulle-i3",
+        "url": null,
+        "receivedAt": "2026-12-18T09:44:03.484Z"
+      },
+      {
+        "label": "Research vacancy announcement · bulle-i3",
+        "url": null,
+        "receivedAt": "2026-12-23T12:40:06.590Z"
+      },
+      {
+        "label": "Institutional recruitment information",
+        "url": "https://eric.univ-lyon2.fr/weberic/?cat=15",
+        "receivedAt": "2026-12-27T09:18:00.000Z"
+      }
+    ],
+    "announcements": [
+      {
+        "id": "announcement-eb180c25e879722479363937",
+        "announcedAt": "2026-12-11T08:17:35.000Z"
+      }
+    ],
+    "attachments": []
+  },
+  {
+    "id": "ets-c5i-multi-agent-decision-support-postdocs-2027",
+    "title": "Three Postdoctoral Fellowships — Automation and Decision Support, Distributed Systems and Multi-Agent Systems",
+    "jobType": "Postdoc",
+    "organization": "École de technologie supérieure",
+    "laboratory": "C5I Research Centre",
+    "country": "Canada",
+    "city": "Montréal",
+    "topics": [
+      "AI & Machine Learning",
+      "Human–Computer Interaction",
+      "Software Engineering"
+    ],
+    "duration": "2 years, renewable",
+    "compensation": "CAD 80,000–88,000/year",
+    "startDate": null,
+    "applicationDeadline": null,
+    "contact": "nadjia.kara@etsmtl.ca",
+    "applicationUrl": null,
+    "description": "Three research fellowships based at ÉTS in Montréal on distributed AI, multi-agent coordination, adaptive reasoning and explainable decision-support. The centre works on security and intelligent systems applications. Selection requires a relevant PhD obtained within five years. Start as soon as possible; submit a single PDF with CV, publications, research statement and referees.",
+    "publishedAt": "2026-11-30T21:09:41.000Z",
+    "updatedAt": "2026-12-27T09:18:00.000Z",
+    "sources": [
+      {
+        "label": "Research vacancy announcement · bulle-i3",
+        "url": null,
+        "receivedAt": "2026-12-09T07:37:54.063Z"
+      }
+    ],
+    "announcements": [
+      {
+        "id": "announcement-a905baa1719925a9e75804f9",
+        "announcedAt": "2026-11-30T21:09:41.000Z"
+      }
+    ],
+    "attachments": []
+  },
+  {
+    "id": "mines-saint-etienne-mas-explainability-stage-2027",
+    "title": "Master 2 Internship — An Explainability Framework for Multi-Agent Organizations",
+    "jobType": "Internship",
+    "organization": "Mines Saint-Étienne",
+    "laboratory": null,
+    "country": "France",
+    "city": "Saint-Étienne",
+    "topics": [
+      "AI & Machine Learning",
+      "Human–Computer Interaction",
+      "Software Engineering"
+    ],
+    "duration": "5 months",
+    "compensation": null,
+    "startDate": null,
+    "applicationDeadline": null,
+    "contact": "elena.yan@emse.fr; gnardin@emse.fr",
+    "applicationUrl": null,
+    "description": "Extend an existing BDI-agent explainability framework to MAS organization-level explanations from JaCaMo execution traces. The case study uses an educational skateboard assembly line. Start February or March 2027; send CV, motivation letter and Master's transcripts.",
+    "publishedAt": "2026-12-17T15:24:25.000Z",
+    "updatedAt": "2026-12-27T09:18:00.000Z",
+    "sources": [
+      {
+        "label": "Research vacancy announcement · bulle-i3",
+        "url": null,
+        "receivedAt": "2026-12-18T10:35:53.605Z"
+      }
+    ],
+    "announcements": [
+      {
+        "id": "announcement-c1dde17f3745bfa3abbacbcf",
+        "announcedAt": "2026-12-17T15:24:25.000Z"
+      }
+    ],
+    "attachments": []
+  },
+  {
+    "id": "edf-agentic-document-ai-knowledge-graphs-stage-2027",
+    "title": "Stage M2 — Orchestration agentique de l’IA documentaire guidée par les graphes de connaissances",
+    "jobType": "Internship",
+    "organization": "EDF R&D",
+    "laboratory": "SEQUOIA / SOAD",
+    "country": "France",
+    "city": "Palaiseau",
+    "topics": ["AI & Machine Learning", "Data Science", "Software Engineering"],
+    "duration": "6 months",
+    "compensation": null,
+    "startDate": null,
+    "applicationDeadline": null,
+    "contact": "fatma-zohra.hannou@edf.fr; eric.lavergne@edf.fr",
+    "applicationUrl": null,
+    "description": "Stage de recherche à EDF Lab Paris-Saclay : orchestration neuro-symbolique d’agents spécialisés dans la recherche documentaire, à partir de graphes de connaissances et de classification d'intentions. Évaluation de la qualité, du coût, de la latence et de l'explicabilité. Début souhaité en mars 2027. CV et lettre de motivation.",
+    "publishedAt": "2026-12-03T21:00:18.000Z",
+    "updatedAt": "2026-12-27T09:18:00.000Z",
+    "sources": [
+      {
+        "label": "Research vacancy announcement · bulle-i3",
+        "url": null,
+        "receivedAt": "2026-12-09T07:37:54.353Z"
+      }
+    ],
+    "announcements": [
+      {
+        "id": "announcement-1caacfefd019e88b00510d3a",
+        "announcedAt": "2026-12-03T21:00:18.000Z"
+      }
+    ],
+    "attachments": []
+  },
+  {
+    "id": "ucl-human-centred-cyber-physical-security-phds-2027",
+    "title": "Up to Four Fully Funded PhDs in Human-Centred Cyber-Physical Security",
+    "jobType": "PhD",
+    "organization": "University College London",
+    "laboratory": "EPSRC CDT in Cyber-Physical Risk / UCL Interaction Centre",
+    "country": "United Kingdom",
+    "city": "London",
+    "topics": [
+      "Human–Computer Interaction",
+      "Cybersecurity",
+      "AI & Machine Learning",
+      "Extended Reality",
+      "Robotics & HRI"
+    ],
+    "duration": "4 years",
+    "compensation": "Tuition and approximately £30,000 stipend (2027/28); UK Home fee eligibility required",
+    "startDate": null,
+    "applicationDeadline": "2027-01-31",
+    "contact": "m.colley@ucl.ac.uk",
+    "applicationUrl": "https://www.ucl.ac.uk/engineering/security-crime-science/study/postgraduate-research/epsrc-centre-doctoral-training-cyber-physical-risk/how-apply-and-secure-funding",
+    "description": "Collective call for up to four doctoral projects on human-centred cyber-physical safety: resilient teleoperation, threat assessment for mobility, safety of adaptive interfaces and secure guide robots. Start October 2027. Applicants should contact the supervisor with a CV before applying; deadline 23:59 UK time.",
+    "publishedAt": "2026-12-17T11:42:12.000Z",
+    "updatedAt": "2026-12-27T09:18:00.000Z",
+    "sources": [
+      {
+        "label": "Research vacancy announcement · CHI-JOBS",
+        "url": null,
+        "receivedAt": "2026-12-18T08:02:49.637Z"
+      },
+      {
+        "label": "Institutional recruitment information",
+        "url": "https://www.ucl.ac.uk/engineering/security-crime-science/study/postgraduate-research/epsrc-centre-doctoral-training-cyber-physical-risk",
+        "receivedAt": "2026-12-27T09:18:00.000Z"
+      }
+    ],
+    "announcements": [
+      {
+        "id": "announcement-e15c04cda601188deea81591",
+        "announcedAt": "2026-12-17T11:42:12.000Z"
+      }
+    ],
+    "attachments": []
+  },
+  {
+    "id": "inrae-mistea-opensilex-deduplication-stage-2027",
+    "title": "Stage M2 — Détection et gestion des doublons de données scientifiques d’OpenSILEX",
+    "jobType": "Internship",
+    "organization": "INRAE",
+    "laboratory": "MISTEA",
+    "country": "France",
+    "city": "Montpellier",
+    "topics": ["AI & Machine Learning", "Data Science", "Software Engineering"],
+    "duration": "6 months",
+    "compensation": null,
+    "startDate": null,
+    "applicationDeadline": null,
+    "contact": "mouhamadou.ba@inrae.fr; danai.symeonidou@inrae.fr; isabelle.alic@inrae.fr",
+    "applicationUrl": null,
+    "description": "Développer une méthode de détection et gestion des doublons de données scientifiques dans OpenSILEX, par des approches symboliques et des modèles de langage. Stage de fin d'études Master 2 ou ingénieur, à partir de février 2027.",
+    "publishedAt": "2026-12-07T14:26:22.000Z",
+    "updatedAt": "2026-12-27T09:18:00.000Z",
+    "sources": [
+      {
+        "label": "Research vacancy announcement · bulle-i3",
+        "url": null,
+        "receivedAt": "2026-12-09T07:37:56.515Z"
+      }
+    ],
+    "announcements": [
+      {
+        "id": "announcement-e22aa9749643554dee75460f",
+        "announcedAt": "2026-12-07T14:26:22.000Z"
+      }
+    ],
+    "attachments": []
+  },
+  {
+    "id": "mines-saint-etienne-agentic-interactions-regulation-stage-2027",
+    "title": "Stage M2 — Interactions et organisations dans l’IA agentique / Régulation de SMA",
+    "jobType": "Internship",
+    "organization": "Mines Saint-Étienne",
+    "laboratory": "Fayol Institute",
+    "country": "France",
+    "city": "Saint-Étienne",
+    "topics": [
+      "AI & Machine Learning",
+      "Software Engineering",
+      "Human–Computer Interaction"
+    ],
+    "duration": "5 months",
+    "compensation": null,
+    "startDate": null,
+    "applicationDeadline": null,
+    "contact": "guillaume.muller@emse.fr",
+    "applicationUrl": null,
+    "description": "Étudier l'amélioration de l'organisation et des interactions dans les systèmes fondés sur des agents LLM, à travers les méthodes de régulation des systèmes multi-agents. Démarrage mi-mars 2027 au plus tard. Contacter l'équipe pour les modalités détaillées.",
+    "publishedAt": "2026-12-15T17:27:29.000Z",
+    "updatedAt": "2026-12-27T09:18:00.000Z",
+    "sources": [
+      {
+        "label": "Research vacancy announcement · bulle-i3",
+        "url": null,
+        "receivedAt": "2026-12-18T10:19:30.678Z"
+      }
+    ],
+    "announcements": [
+      {
+        "id": "announcement-80406a6b66b25d0051458711",
+        "announcedAt": "2026-12-15T17:27:29.000Z"
+      }
+    ],
+    "attachments": []
+  },
+  {
+    "id": "irit-elipse-visual-impairment-mobility-stage-2027",
+    "title": "Stage M1/M2 — Conception participative d’outils d’assistance à la mobilité pour les personnes déficientes visuelles",
+    "jobType": "Internship",
+    "organization": "IRIT / Université de Toulouse",
+    "laboratory": "ELIPSE",
+    "country": "France",
+    "city": "Toulouse",
+    "topics": [
+      "Human–Computer Interaction",
+      "Computer Vision",
+      "Human Factors",
+      "AI & Machine Learning"
+    ],
+    "duration": "5–6 months",
+    "compensation": null,
+    "startDate": null,
+    "applicationDeadline": null,
+    "contact": "emilie.clement@irit.fr; philippe.truillet@irit.fr; antonio.serpa@irit.fr",
+    "applicationUrl": null,
+    "description": "Concevoir, développer et tester avec les utilisateurs des prototypes d'assistance à la mobilité (lunettes, canne et accessoires connectés). Ateliers participatifs pour adapter les dispositifs aux besoins; programmation, informatique embarquée et vision par ordinateur. À partir de février 2027. CV et lettre personnelle.",
+    "publishedAt": "2026-12-10T09:44:58.000Z",
+    "updatedAt": "2026-12-27T09:18:00.000Z",
+    "sources": [
+      {
+        "label": "Research vacancy announcement · bulle-i3",
+        "url": null,
+        "receivedAt": "2026-12-18T09:39:40.808Z"
+      }
+    ],
+    "announcements": [
+      {
+        "id": "announcement-70b92a93e0cbd357d2c0adeb",
+        "announcedAt": "2026-12-10T09:44:58.000Z"
+      }
+    ],
+    "attachments": []
+  },
+  {
+    "id": "edf-rd-ai-competitive-intelligence-stage-2027",
+    "title": "Stage M1/M2 — Outils informatiques et IA pour la veille et l’analyse concurrentielle",
+    "jobType": "Internship",
+    "organization": "EDF R&D",
+    "laboratory": "SEQUOIA",
+    "country": "France",
+    "city": "Palaiseau",
+    "topics": [
+      "AI & Machine Learning",
+      "Data Science",
+      "Software Engineering",
+      "Human–Computer Interaction"
+    ],
+    "duration": "Up to 6 months",
+    "compensation": "Paid internship",
+    "startDate": null,
+    "applicationDeadline": null,
+    "contact": "juliana.thiery@edf.fr",
+    "applicationUrl": null,
+    "description": "Stage de R&D appliquée à l'amélioration des processus de veille et d'analyse concurrentielle : analyse des besoins, prototypage d'outils de collecte, de NLP, de bases de connaissances et de visualisation; intégration et tests utilisateurs. M1 de préférence ou M2, début à convenir dès janvier 2027.",
+    "publishedAt": "2026-12-04T08:48:06.000Z",
+    "updatedAt": "2026-12-27T09:18:00.000Z",
+    "sources": [
+      {
+        "label": "Research vacancy announcement · bulle-i3",
+        "url": null,
+        "receivedAt": "2026-12-09T07:37:54.885Z"
+      }
+    ],
+    "announcements": [
+      {
+        "id": "announcement-49f0d67f0b8f616928d8c781",
+        "announcedAt": "2026-12-04T08:48:06.000Z"
+      }
+    ],
+    "attachments": []
+  },
+  {
+    "id": "kcl-stroke-movement-coaching-phd-2027",
+    "title": "PhD — Advanced Action Recognition for Real-Time Movement Coaching for Stroke Survivors",
+    "jobType": "PhD",
+    "organization": "King’s College London",
+    "laboratory": "EPSRC DRIVE-Health",
+    "country": "United Kingdom",
+    "city": "London",
+    "topics": [
+      "Computer Vision",
+      "AI & Machine Learning",
+      "Human–Computer Interaction",
+      "Human Factors"
+    ],
+    "duration": "4 years",
+    "compensation": "Expected £24,437 tax-free stipend in 2027/28 + £2,000/year DRIVE-Health enhancement; tuition covered",
+    "startDate": null,
+    "applicationDeadline": "2027-01-19",
+    "contact": "ulrike.hammerbeck@kcl.ac.uk",
+    "applicationUrl": "https://www.drive-health.org.uk/project/advanced-action-recognition-for-real-time-movement-coaching-for-stroke-survivors/",
+    "description": "Develop pose estimation and computational action recognition for personalised corrective feedback and adaptive rehabilitation. Funded for home and international applicants. Project 2728cfm048, start October 2027; deadline 13:00 UK time.",
+    "publishedAt": "2026-12-16T14:15:11.000Z",
+    "updatedAt": "2026-12-27T09:18:00.000Z",
+    "sources": [
+      {
+        "label": "Research vacancy announcement · CHI-JOBS",
+        "url": null,
+        "receivedAt": "2026-12-16T18:46:42.515Z"
+      },
+      {
+        "label": "Institutional recruitment information",
+        "url": "https://www.drive-health.org.uk/project/advanced-action-recognition-for-real-time-movement-coaching-for-stroke-survivors/",
+        "receivedAt": "2026-12-27T09:18:00.000Z"
+      }
+    ],
+    "announcements": [
+      {
+        "id": "announcement-5ee5b041ce228923cb175bf6",
+        "announcedAt": "2026-12-16T14:15:11.000Z"
+      }
+    ],
+    "attachments": []
+  },
+  {
+    "id": "kcl-stroke-markerless-motion-capture-phd-2027",
+    "title": "PhD — Developing Accurate Single-Camera Markerless Motion Capture for Upper-Limb Assessment After Stroke",
+    "jobType": "PhD",
+    "organization": "King’s College London",
+    "laboratory": "MRC Doctoral Landscape Award",
+    "country": "United Kingdom",
+    "city": "London",
+    "topics": [
+      "Computer Vision",
+      "AI & Machine Learning",
+      "Human–Computer Interaction",
+      "Human Factors"
+    ],
+    "duration": "4 years",
+    "compensation": "Expected £24,437 tax-free stipend in 2027/28; tuition covered",
+    "startDate": null,
+    "applicationDeadline": "2027-01-27",
+    "contact": "ulrike.hammerbeck@kcl.ac.uk",
+    "applicationUrl": "https://kcl-mrcdtp.com/project/developing-accurate-single-camera-markerless-motion-capture-for-upper-limb-assessment-after-stroke/",
+    "description": "Optimise single-camera motion capture using a dataset of concurrent marker-based and markerless measurements, and evaluate accuracy and recovery in stroke rehabilitation. Open to home and international applicants; applications open 11 Jan 2027, close 27 Jan at 13:00 UK time; start October 2027.",
+    "publishedAt": "2026-12-16T14:15:11.000Z",
+    "updatedAt": "2026-12-27T09:18:00.000Z",
+    "sources": [
+      {
+        "label": "Research vacancy announcement · CHI-JOBS",
+        "url": null,
+        "receivedAt": "2026-12-16T18:46:42.515Z"
+      },
+      {
+        "label": "Institutional recruitment information",
+        "url": "https://kcl-mrcdtp.com/project/developing-accurate-single-camera-markerless-motion-capture-for-upper-limb-assessment-after-stroke/",
+        "receivedAt": "2026-12-27T09:18:00.000Z"
+      }
+    ],
+    "announcements": [
+      {
+        "id": "announcement-cc9e093441184a08429120e8",
+        "announcedAt": "2026-12-16T14:15:11.000Z"
+      }
+    ],
+    "attachments": []
+  },
+  {
+    "id": "liris-icar-llm-inference-bias-stage-2027",
+    "title": "Stage M2 — Rôle des stéréotypes dans les techniques d’accélération des grands modèles de langue",
+    "jobType": "Internship",
+    "organization": "Centrale Lyon / ENS de Lyon",
+    "laboratory": "LIRIS / ICAR",
+    "country": "France",
+    "city": "Écully",
+    "topics": ["AI & Machine Learning", "Data Science"],
+    "duration": "4–5 months",
+    "compensation": "Approximately €650/month",
+    "startDate": null,
+    "applicationDeadline": "2027-01-04",
+    "contact": "julien.velcin@ec-lyon.fr",
+    "applicationUrl": null,
+    "description": "Étudier les relations entre les techniques d'accélération d'inférence des LLM et les biais liés aux représentations stéréotypées. Revue, choix de corpus, expériences de compression, sortie anticipée et analyse des représentations internes. Début idéal début mars 2027. CV, lettre et derniers relevés de notes.",
+    "publishedAt": "2026-12-16T16:04:34.000Z",
+    "updatedAt": "2026-12-27T09:18:00.000Z",
+    "sources": [
+      {
+        "label": "Research vacancy announcement · bulle-i3",
+        "url": null,
+        "receivedAt": "2026-12-18T10:27:37.285Z"
+      }
+    ],
+    "announcements": [
+      {
+        "id": "announcement-3e09e57bc28e358e53fd5da6",
+        "announcedAt": "2026-12-16T16:04:34.000Z"
+      }
+    ],
+    "attachments": []
+  },
+  {
+    "id": "dynafor-irit-forest-biodiversity-lidar-stage-2027",
+    "title": "Stage M2 — Prédiction et spatialisation multimodale de l’IBP par télédétection optique et LiDAR",
+    "jobType": "Internship",
+    "organization": "INRAE / INP-Agro Toulouse / IRIT",
+    "laboratory": "DYNAFOR",
+    "country": "France",
+    "city": "Castanet-Tolosan",
+    "topics": [
+      "Computer Vision",
+      "AI & Machine Learning",
+      "Data Science",
+      "Graphics & Visualization"
+    ],
+    "duration": "6 months",
+    "compensation": "Approximately €630/month (according to original flyer)",
+    "startDate": null,
+    "applicationDeadline": null,
+    "contact": "david.sheeren@toulouse-inp.fr; nicolas.mellado@irit.fr",
+    "applicationUrl": null,
+    "description": "Prédire l'indice de biodiversité potentielle des forêts à partir de nuages de points LiDAR 3D et d'orthophotos, par apprentissage profond et fusion multimodale. Début annoncé mars 2027. La pièce jointe indique une ancienne échéance du 30 octobre 2026 mais l'annonce a été relayée le 25 novembre : demander au contact si le poste reste ouvert.",
+    "publishedAt": "2026-11-25T15:33:42.000Z",
+    "updatedAt": "2026-12-27T09:18:00.000Z",
+    "sources": [
+      {
+        "label": "Research vacancy announcement · GDR IG-RV",
+        "url": null,
+        "receivedAt": "2026-11-25T17:20:43.298Z"
+      }
+    ],
+    "announcements": [
+      {
+        "id": "announcement-1c39d886a1fba2cee1d8422a",
+        "announcedAt": "2026-11-25T15:33:42.000Z"
+      }
+    ],
+    "attachments": []
+  },
+  {
+    "id": "mbzuai-tue-agriculture-hci-postdocs-2027",
+    "title": "Two Postdoctoral Researchers — Human–Computer Interaction and AI for Agriculture",
+    "jobType": "Postdoc",
+    "organization": "MBZUAI / Eindhoven University of Technology",
+    "laboratory": null,
+    "country": null,
+    "city": null,
+    "topics": [
+      "Human–Computer Interaction",
+      "AI & Machine Learning",
+      "Data Science",
+      "Human Factors"
+    ],
+    "duration": null,
+    "compensation": null,
+    "startDate": null,
+    "applicationDeadline": null,
+    "contact": null,
+    "applicationUrl": "https://forms.gle/L6ikiN2n7GrWuLsr5",
+    "description": "Two complementary profiles for an international project on uncertainty communication in AI agricultural advisory services: participatory/ethnographic research and quantitative/NLP methods. One appointment in Abu Dhabi, UAE, and one in Eindhoven, Netherlands; assignment of research profiles to institutions is not yet fixed. Fieldwork in Kenya and India.",
+    "publishedAt": "2026-12-10T13:12:05.000Z",
+    "updatedAt": "2026-12-27T09:18:00.000Z",
+    "sources": [
+      {
+        "label": "Research vacancy announcement · CHI-JOBS",
+        "url": null,
+        "receivedAt": "2026-12-14T14:33:31.982Z"
+      }
+    ],
+    "announcements": [
+      {
+        "id": "announcement-0f6ae5dfa1723b296aa10e9f",
+        "announcedAt": "2026-12-10T13:12:05.000Z"
+      }
+    ],
+    "attachments": []
+  },
+  {
+    "id": "centralesupelec-alten-multi-agent-requirements-stage-2027",
+    "title": "Stage M2 — Architecture multi-agents et ingénierie des exigences",
+    "jobType": "Internship",
+    "organization": "CentraleSupélec / ALTEN",
+    "laboratory": "MICS",
+    "country": "France",
+    "city": "Gif-sur-Yvette",
+    "topics": ["AI & Machine Learning", "Software Engineering"],
+    "duration": "6 months",
+    "compensation": null,
+    "startDate": null,
+    "applicationDeadline": null,
+    "contact": "wassila.ouerdane@centralesupelec.fr; svetlana.dicheva@alten.com",
+    "applicationUrl": null,
+    "description": "Concevoir et évaluer une architecture multi-agents fondée sur des LLM pour l'analyse d'exigences industrielles dans la chaire Trustworthy Multi-Agent Systems for Critical Industries. Pour M2 ou dernière année ingénieur. Départ mi-avril 2027, candidature fin janvier 2027 (jour non précisé).",
+    "publishedAt": "2026-12-12T17:32:04.000Z",
+    "updatedAt": "2026-12-27T09:18:00.000Z",
+    "sources": [
+      {
+        "label": "Research vacancy announcement · bulle-i3",
+        "url": null,
+        "receivedAt": "2026-12-18T09:48:24.776Z"
+      }
+    ],
+    "announcements": [
+      {
+        "id": "announcement-6290f6e2893df9027c1a83be",
+        "announcedAt": "2026-12-12T17:32:04.000Z"
+      }
+    ],
+    "attachments": []
   }
 ]

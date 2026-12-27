@@ -1,0 +1,7 @@
+{
+  "parts": [
+    {
+      "text": "This internship aims to extend an existing multi-level explainability framework for BDI agents to incorporate explainability addressing the organization of MAS, generated from traces collected from the execution of the MAS based on JaCaMo."
+    }
+  ]
+}
