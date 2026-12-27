@@ -20499,5 +20499,41 @@
     ],
     "announcements": [],
     "attachments": []
+  },
+  {
+    "id": "bretagne-inp-enib-mcf-informatique-2027",
+    "title": "Maître ou maîtresse de conférences en informatique",
+    "jobType": "Faculty",
+    "organization": "Bretagne INP / ENIB",
+    "laboratory": "Lab-STICC",
+    "country": "France",
+    "city": "Plouzané",
+    "topics": ["Human–Computer Interaction", "Graphics & Visualization"],
+    "duration": null,
+    "compensation": null,
+    "startDate": null,
+    "applicationDeadline": null,
+    "contact": "lepevedic@enib.fr",
+    "applicationUrl": null,
+    "description": "Campagne 2027, section CNU 27. Le poste associe des enseignements en informatique à l’ENIB et un projet de recherche dans une des trois équipes du pôle Interaction du Lab-STICC : COMMEDIA, INUIT ou RAMBO. Le volet INUIT couvre notamment les interfaces immersives et tangibles ainsi que la collaboration humain-humain ou humain-systèmes intelligents.",
+    "publishedAt": "2026-12-15T17:18:49.325Z",
+    "updatedAt": "2026-12-27T08:59:00.000Z",
+    "sources": [
+      {
+        "label": "AFXR",
+        "url": "https://www.afxr.org/articles/227051-poste-de-mcf-en-informatique-a-bretagne-inp-enib-brest",
+        "receivedAt": "2026-12-27T08:59:00.000Z"
+      }
+    ],
+    "announcements": [],
+    "attachments": [
+      {
+        "name": "2026_11_25-Profil_MCF27_2027-2-2_VOTE_CA.pdf",
+        "url": "https://app.assoconnect.com/services/storage?id=8218129&secret=bbL55bP6O2egdCaswk0HEZESuE07vM7yFbSy7skh&timestamp=1797430974&type=document",
+        "mediaType": "application/pdf",
+        "size": 229863,
+        "receivedAt": "2026-12-27T08:59:00.000Z"
+      }
+    ]
   }
 ]
