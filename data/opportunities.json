@@ -21400,5 +21400,123 @@
       }
     ],
     "attachments": []
+  },
+  {
+    "id": "lium-gemsil-ems-xr-m2-internship-2027",
+    "title": "Stage M2 — Guidage par stimulation électrique musculaire en réalité étendue",
+    "jobType": "Internship",
+    "organization": "Le Mans Université",
+    "laboratory": "LIUM / IEIAH",
+    "country": "France",
+    "city": "Laval",
+    "topics": ["Human–Computer Interaction", "Extended Reality"],
+    "duration": "5 à 6 mois",
+    "compensation": "Gratification réglementaire",
+    "startDate": null,
+    "applicationDeadline": null,
+    "contact": "gregoire.richard@univ-lemans.fr",
+    "applicationUrl": null,
+    "description": "Concevoir et évaluer un dispositif de guidage du geste combinant un environnement XR et un prototype de stimulation électrique musculaire. Le stage comprend le développement de l’environnement, l’interfaçage du prototype et une première étude utilisateur. Période prévue de février à juillet 2027. Les candidatures sont examinées au fil de l’eau.",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "updatedAt": "2026-12-29T00:00:00.000Z",
+    "sources": [
+      {
+        "label": "ATIEF",
+        "url": "https://www.atief.fr/emploi/stage-m2-guidage-par-stimulation-%C3%A9lectrique-musculaire-en-r%C3%A9alit%C3%A9-%C3%A9tendue",
+        "receivedAt": "2026-12-29T00:00:00.000Z"
+      },
+      {
+        "label": "AFXR",
+        "url": "https://www.afxr.org/articles/227048-stage-m2-ems-et-realite-etendue-lium-laval",
+        "receivedAt": "2026-12-29T00:00:00.000Z"
+      }
+    ],
+    "announcements": [],
+    "attachments": [
+      {
+        "name": "Offre_stage_M2_GEMSIL_v1.pdf",
+        "url": "https://app.assoconnect.com/services/storage?id=8218116&secret=KVomPXN9EvmAEa7L524Oaua9crm3So4L8uOghetu&timestamp=1797430796&type=document",
+        "mediaType": "application/pdf",
+        "size": 626604,
+        "receivedAt": "2026-12-29T00:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "lium-eyes-on-it-visual-search-vr-m2-internship-2027",
+    "title": "Stage M2 — Stratégies de recherche visuelle d’objets en réalité virtuelle",
+    "jobType": "Internship",
+    "organization": "Le Mans Université",
+    "laboratory": "LIUM / IEIAH",
+    "country": "France",
+    "city": "Laval",
+    "topics": ["Human–Computer Interaction", "Extended Reality"],
+    "duration": "5 à 6 mois",
+    "compensation": "Gratification réglementaire",
+    "startDate": null,
+    "applicationDeadline": null,
+    "contact": "pierre.laforcade@univ-lemans.fr",
+    "applicationUrl": null,
+    "description": "Dans le projet Eyes On It!, identifier et modéliser des stratégies de recherche visuelle d’objets et les guidages susceptibles d’en faciliter l’apprentissage. Le stage relie les stratégies aux indicateurs du regard et peut déboucher sur des prototypes de situations d’entraînement en réalité virtuelle.",
+    "publishedAt": "2026-12-07T16:32:00.000Z",
+    "updatedAt": "2026-12-29T00:00:00.000Z",
+    "sources": [
+      {
+        "label": "ATIEF",
+        "url": "https://www.atief.fr/emploi/stage-m2-strat%C3%A9gies-de-recherche-visuelle-dobjets-en-rv",
+        "receivedAt": "2026-12-29T00:00:00.000Z"
+      }
+    ],
+    "announcements": [],
+    "attachments": [
+      {
+        "name": "sujet-stage-M2-strategies-recherche-visuelle.pdf",
+        "url": "https://www.atief.fr/sites/default/files/documents/sujet-stage-M2-strategies-recherche-visuelle.pdf",
+        "mediaType": "application/pdf",
+        "size": 130264,
+        "receivedAt": "2026-12-29T00:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "ibisc-arrow-multisensory-ar-walking-m2-internship-2027",
+    "title": "Stage M2 — Effets des retours multisensoriels sur la marche en réalité augmentée",
+    "jobType": "Internship",
+    "organization": "Université Évry Paris-Saclay",
+    "laboratory": "IBISC / LBEPS",
+    "country": "France",
+    "city": "Évry-Courcouronnes",
+    "topics": ["Human–Computer Interaction", "Extended Reality"],
+    "duration": null,
+    "compensation": null,
+    "startDate": null,
+    "applicationDeadline": null,
+    "contact": "Guillaume.Bouyer@ensiie.fr",
+    "applicationUrl": null,
+    "description": "Dans le projet ARROW, développer des retours multisensoriels en réalité augmentée et étudier leurs effets sur le mouvement, la performance, la physiologie et les sensations pendant la marche. Envoyer le dossier aux deux encadrants indiqués dans le PDF.",
+    "publishedAt": "2026-12-14T11:15:40.000Z",
+    "updatedAt": "2026-12-29T00:00:00.000Z",
+    "sources": [
+      {
+        "label": "Laboratoire IBISC",
+        "url": "https://www.ibisc.univ-evry.fr/offre-de-stage-master-2-equipe-ira2-projet-arrow-en-collaboration-avec-le-lbeps-impacts-des-feedbacks-multisensoriels-sur-le-mouvement-et-la-physiologie-de-la-marche-en-realite-augmentee/",
+        "receivedAt": "2026-12-29T00:00:00.000Z"
+      },
+      {
+        "label": "AFXR",
+        "url": "https://www.afxr.org/articles/227055-stage-m2-realite-augmentee-marche",
+        "receivedAt": "2026-12-29T00:00:00.000Z"
+      }
+    ],
+    "announcements": [],
+    "attachments": [
+      {
+        "name": "Offre-Stage-ARROW-IBISC-LBEPS-ESSI-2026.pdf",
+        "url": "https://www.ibisc.univ-evry.fr/wp-content/uploads/2026/12/Offre-Stage-ARROW-IBISC-LBEPS-ESSI-2026.pdf",
+        "size": 477490,
+        "mediaType": "application/pdf",
+        "receivedAt": "2026-12-29T00:00:00.000Z"
+      }
+    ]
   }
 ]
