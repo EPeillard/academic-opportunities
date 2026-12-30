@@ -18809,13 +18809,23 @@
     "contact": "theophanis.tsandilas@inria.fr",
     "applicationUrl": "https://jobs.inria.fr/public/classic/fr/offres/2026-10727",
     "description": "Design and prototype interaction techniques that help collaborators sketch in augmented reality while tracking and reconciling changes to shared 3D content.",
-    "publishedAt": "2026-11-21T00:00:00.000Z",
-    "updatedAt": "2026-11-21T00:00:00.000Z",
+    "publishedAt": "2026-10-14T00:00:00.000Z",
+    "updatedAt": "2026-12-30T00:00:00.000Z",
     "sources": [
       {
         "label": "Official vacancy (first verified 2026-11-21)",
         "url": "https://jobs.inria.fr/public/classic/fr/offres/2026-10727",
         "receivedAt": "2026-11-21T00:00:00.000Z"
+      },
+      {
+        "label": "GdR IHM — annonce du 14 octobre 2026",
+        "url": "https://gdr-ihm.cnrs.fr/animation/jeunes-chercheuses-jeunes-chercheurs/offres-jcjc/",
+        "receivedAt": "2026-12-30T00:00:00.000Z"
+      },
+      {
+        "label": "AFXR — relance du 26 novembre 2026",
+        "url": "https://www.afxr.org/articles/224952-stage-m2-dessin-3d-collaboratif-en-realite-augmentee-toulouse",
+        "receivedAt": "2026-12-30T00:00:00.000Z"
       }
     ],
     "announcements": [
@@ -21516,6 +21526,47 @@
         "size": 477490,
         "mediaType": "application/pdf",
         "receivedAt": "2026-12-29T00:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "lcpp-urban-3d-reconstruction-internship-2027",
+    "title": "Stage M2 — Reconstruction 3D d’un environnement urbain",
+    "jobType": "Internship",
+    "organization": "Préfecture de Police",
+    "laboratory": "LCPP / M2E",
+    "country": "France",
+    "city": "Paris",
+    "topics": ["Graphics & Visualization", "Extended Reality"],
+    "duration": "4 à 6 mois",
+    "compensation": null,
+    "startDate": null,
+    "applicationDeadline": null,
+    "contact": "jean-luc.paillat@interieur.gouv.fr",
+    "applicationUrl": "https://www.pass.fonction-publique.gouv.fr/offre/developpement-dune-procedure-de-captation-3d-dun-environnement-urbain",
+    "description": "Comparer des méthodes de reconstruction de scènes urbaines à partir de relevés LiDAR et de photogrammétrie. Le stage vise à produire des modèles 3D allégés pour des expériences immersives. Début annoncé en janvier 2027. Candidature par CV et lettre de motivation aux contacts indiqués par le laboratoire.",
+    "publishedAt": "2026-12-09T00:00:00.000Z",
+    "updatedAt": "2026-12-30T00:00:00.000Z",
+    "sources": [
+      {
+        "label": "PASS — Fonction publique",
+        "url": "https://www.pass.fonction-publique.gouv.fr/offre/developpement-dune-procedure-de-captation-3d-dun-environnement-urbain",
+        "receivedAt": "2026-12-30T00:00:00.000Z"
+      },
+      {
+        "label": "AFXR",
+        "url": "https://www.afxr.org/articles/226329-stage-m2-captation-3d-dun-environnement-urbain",
+        "receivedAt": "2026-12-30T00:00:00.000Z"
+      }
+    ],
+    "announcements": [],
+    "attachments": [
+      {
+        "name": "Sujet_stage_modele3D_urbain(2).pdf",
+        "url": "https://www.pass.fonction-publique.gouv.fr/files/2026-12/Sujet_stage_modele3D_urbain%282%29.pdf",
+        "mediaType": "application/pdf",
+        "size": 69950,
+        "receivedAt": "2026-12-30T00:00:00.000Z"
       }
     ]
   }
