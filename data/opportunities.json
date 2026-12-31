@@ -21569,5 +21569,71 @@
         "receivedAt": "2026-12-30T00:00:00.000Z"
       }
     ]
+  },
+  {
+    "id": "esiea-lii-haptic-device-prototyping-internship-2027",
+    "title": "Stage M1 — Miniaturisation d’un dispositif haptique",
+    "jobType": "Internship",
+    "organization": "ESIEA",
+    "laboratory": "Laboratoire d’Immersion et d’Interaction (LII)",
+    "country": "France",
+    "city": "Laval",
+    "topics": ["Human–Computer Interaction", "Extended Reality"],
+    "duration": null,
+    "compensation": "800 €/mois",
+    "startDate": null,
+    "applicationDeadline": "2027-03-15",
+    "contact": "diego.vilelamonteiro@esiea.fr",
+    "applicationUrl": "https://recrutement.esiea.fr/jobs/8891577",
+    "description": "Miniaturiser un dispositif porté sur la main qui produit des sensations de poids et de pression par circulation de liquide et d’air. Le stage associe prototypage mécanique, électronique embarquée et caractérisation de la réponse du dispositif. Les dates et la durée sont à convenir. Le recrutement peut se terminer dès que la place est pourvue.",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "updatedAt": "2026-12-31T00:00:00.000Z",
+    "sources": [
+      {
+        "label": "ESIEA — Recrutement",
+        "url": "https://recrutement.esiea.fr/jobs/8891577",
+        "receivedAt": "2026-12-31T00:00:00.000Z"
+      },
+      {
+        "label": "GdR IHM — Offres JCJC",
+        "url": "https://gdr-ihm.cnrs.fr/animation/jeunes-chercheuses-jeunes-chercheurs/offres-jcjc/",
+        "receivedAt": "2026-12-31T00:00:00.000Z"
+      }
+    ],
+    "announcements": [],
+    "attachments": []
+  },
+  {
+    "id": "esiea-lii-eeg-fnirs-virtual-reality-internship-2027",
+    "title": "Stage M2 — EEG, fNIRS et cybercinétose en réalité virtuelle",
+    "jobType": "Internship",
+    "organization": "ESIEA",
+    "laboratory": "Laboratoire d’Immersion et d’Interaction (LII)",
+    "country": "France",
+    "city": "Laval",
+    "topics": ["Human–Computer Interaction", "Extended Reality"],
+    "duration": null,
+    "compensation": "1 100 €/mois",
+    "startDate": null,
+    "applicationDeadline": "2027-02-15",
+    "contact": "diego.vilelamonteiro@esiea.fr",
+    "applicationUrl": "https://recrutement.esiea.fr/jobs/8891601",
+    "description": "Étudier l’adaptation sensorielle et la cybercinétose en réalité virtuelle. Le stage couvre la préparation d’un protocole EEG et fNIRS, la collecte des données et l’analyse des signaux pour valider un logiciel expérimental. Début annoncé en février 2027. Le recrutement peut se terminer dès que la place est pourvue.",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "updatedAt": "2026-12-31T00:00:00.000Z",
+    "sources": [
+      {
+        "label": "ESIEA — Recrutement",
+        "url": "https://recrutement.esiea.fr/jobs/8891601",
+        "receivedAt": "2026-12-31T00:00:00.000Z"
+      },
+      {
+        "label": "GdR IHM — Offres JCJC",
+        "url": "https://gdr-ihm.cnrs.fr/animation/jeunes-chercheuses-jeunes-chercheurs/offres-jcjc/",
+        "receivedAt": "2026-12-31T00:00:00.000Z"
+      }
+    ],
+    "announcements": [],
+    "attachments": []
   }
 ]
